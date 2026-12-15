@@ -1,0 +1,25 @@
+{
+  "name": "webtv-live-dev-example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hello world for live dev (hot reload) on Samsung and LG TVs with VibeView",
+  "license": "MIT",
+  "scripts": {
+    "dev": "webpack serve",
+    "shell:tizen": "bash shell/build.sh tizen",
+    "shell:webos": "bash shell/build.sh webos"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@webos-tools/cli": "^3.1.0",
+    "babel-loader": "^9.2.1",
+    "core-js": "^3.39.0",
+    "webpack": "^5.97.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "platforms": {
+    "tizen": {
+      "devServerPort": 8090,
+      "devServerCommand": "npm run dev",
+      "build": {
+        "profiles": {
+          "development": {
+            "command": "npm run shell:tizen",
+            "artifact": "shell/out/shell.wgt"
+          }
+        }
+      }
+    },
+    "webos": {
+      "devServerPort": 8090,
+      "devServerCommand": "npm run dev",
+      "build": {
+        "profiles": {
+          "development": {
+            "command": "npm run shell:webos",
+            "artifact": "shell/out/shell.ipk"
+          }
+        }
+      }
+    }
+  }
+}

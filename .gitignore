@@ -1,0 +1,5 @@
+node_modules/
+shell/out/
+shell/stage/
+.vibeview/*
+!.vibeview/test-spec.json
