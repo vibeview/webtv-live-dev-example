@@ -23,6 +23,30 @@
           }
         }
       }
+    },
+    "titanos": {
+      "devServerPort": 8090,
+      "devServerCommand": "npm run dev",
+      "build": {
+        "profiles": {
+          "development": {
+            "command": "npm run shell:titanos",
+            "artifact": "shell/out/shell.zip"
+          }
+        }
+      }
+    },
+    "vidaa": {
+      "devServerPort": 8090,
+      "devServerCommand": "npm run dev",
+      "build": {
+        "profiles": {
+          "development": {
+            "command": "npm run shell:vidaa",
+            "artifact": "shell/out/shell.zip"
+          }
+        }
+      }
     }
   }
 }

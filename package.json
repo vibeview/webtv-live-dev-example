@@ -2,12 +2,14 @@
   "name": "webtv-live-dev-example",
   "version": "1.0.0",
   "private": true,
-  "description": "Hello world for live dev (hot reload) on Samsung and LG TVs with VibeView",
+  "description": "Hello world for live dev (hot reload) on Samsung, LG, Philips and Hisense TVs with VibeView",
   "license": "MIT",
   "scripts": {
     "dev": "webpack serve",
     "shell:tizen": "bash shell/build.sh tizen",
-    "shell:webos": "bash shell/build.sh webos"
+    "shell:webos": "bash shell/build.sh webos",
+    "shell:titanos": "bash shell/build.sh titanos",
+    "shell:vidaa": "bash shell/build.sh vidaa"
   },
   "devDependencies": {
     "@babel/core": "^7.26.0",
